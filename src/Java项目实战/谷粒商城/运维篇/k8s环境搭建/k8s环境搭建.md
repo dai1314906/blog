@@ -2479,3 +2479,24 @@ Password: P@88w0rd
 Console: http://192.168.152.201:30880
 Account: admin
 Password: Dailin88@#
+
+
+
+# 十七、修改kubesphere一些配置
+
+
+
+1、通过修改ks-installer的configmap可以选装组件，执行以下命令
+
+```shell
+# 交互式命令
+kubectl edit cc ks-installer -n kubesphere-system
+```
+
+2、查看滚动刷新的安装日志，请耐心等待安装成功。
+
+```
+kubectl logs -n kubesphere-system \
+  $(kubectl get pod -n kubesphere-system -l app=ks-install -o jsonpath='{.items[0].metadata.name}') -f
+```
+
