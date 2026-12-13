@@ -1691,7 +1691,7 @@ replicaset.apps/tomcat6-fd99d4dd6   3         3         3       4m52s
 
 
 
-> service/tomcat6      NodePort    10.96.31.47   <none>        8080:31302/TCP   4m52s
+> service/tomcat6      NodePort    10.96.31.47   `<none>`        8080:31302/TCP   4m52s
 
 
 
